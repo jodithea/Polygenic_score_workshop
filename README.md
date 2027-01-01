@@ -46,7 +46,7 @@ The original source of all data in this workshop is described below.
 
 * Files: EUR.QC.bed, .bim, and .fam
 * Source: [Google Drive](https://drive.google.com/file/d/1x_G0Gxk9jFMY-PMqwtg6-vdEyUPp5p5u/view)
-	- Also accesible via the [PRS Tutorial](https://choishingwan.github.io/PRS-Tutorial/prsice/) under 'Required Data', by Shing Wan Choi
+	- Also accessible via the [PRS Tutorial](https://choishingwan.github.io/PRS-Tutorial/prsice/) under 'Required Data', by Shing Wan Choi
 * This is simulated data based on 1000 Genomes Project European samples, provided by Shing Wan Choi as part of the “Basic Tutorial for Polygenic Risk Score Analyses”
 
 ### Individual Covariate Data
@@ -55,7 +55,7 @@ The original source of all data in this workshop is described below.
 	- EUR.cov = sex of each individual
 	- EUR.eigenvec = six ancestry PCs for each individual
 * Source: [Google Drive](https://drive.google.com/file/d/1x_G0Gxk9jFMY-PMqwtg6-vdEyUPp5p5u/view)
-	- Also accesible via the [PRS Tutorial](https://choishingwan.github.io/PRS-Tutorial/prsice/) under 'Required Data', by Shing Wan Choi
+	- Also accessible via the [PRS Tutorial](https://choishingwan.github.io/PRS-Tutorial/prsice/) under 'Required Data', by Shing Wan Choi
 * This is simulated data based on 1000 Genomes Project European samples, provided by Shing Wan Choi as part of the “Basic Tutorial for Polygenic Risk Score Analyses”
 
 
@@ -129,7 +129,7 @@ Follow the scripts in the '01_Create_PGS' directory. Below is a step-by-step sum
 * Allele-order differences alone (e.g. A/G vs G/A) are retained and do not require allele swapping because PLINK --score can score the specified effect allele directly
 * Changes are made to the genotype data. The SBayesRC *.snpRes file remains unchanged
 
-## Run PLINK to Calulate Polygenic Scores
+## Run PLINK to Calculate Polygenic Scores
 
 * Script: '05_Plink_PGS_scores.sh'
 * Use PLINK with the PGS weights (SBayesRC *.snpRes file) and the aligned genotype data (.bed/.bim/.fam files) to create PGS scores for the genotyped individuals
